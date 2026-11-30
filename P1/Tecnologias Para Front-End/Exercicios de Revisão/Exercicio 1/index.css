@@ -1,0 +1,11 @@
+#cartoes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.cartao {
+    background-color: lightgray;
+    padding: 20px;
+    border-radius: 8px;
+}
